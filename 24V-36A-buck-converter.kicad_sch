@@ -3420,7 +3420,7 @@
 	)
 	(wire
 		(pts
-			(xy 134.62 143.51) (xy 137.16 143.51)
+			(xy 134.62 143.51) (xy 147.32 143.51)
 		)
 		(stroke
 			(width 0)
@@ -3587,16 +3587,6 @@
 			(type default)
 		)
 		(uuid "c3c3a805-3b32-4e55-8da1-1baf45b32363")
-	)
-	(wire
-		(pts
-			(xy 144.78 143.51) (xy 147.32 143.51)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c485ba42-3a78-43b6-ab8f-05a128fe641d")
 	)
 	(wire
 		(pts
@@ -7948,74 +7938,6 @@
 			(project "24V-36A-buck-converter"
 				(path "/ce8faf9b-a750-47d1-8425-288b950825c1"
 					(reference "#PWR014")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 140.97 143.51 90)
-		(mirror x)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "ce38ec45-f7b6-402b-9e77-5f751fbb97c5")
-		(property "Reference" "R10"
-			(at 140.97 138.43 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "0"
-			(at 140.97 140.97 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
-			(at 140.97 141.732 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 140.97 143.51 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 140.97 143.51 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "7c8fe2d6-7e7b-4212-860b-5959c35f4348")
-		)
-		(pin "2"
-			(uuid "6096b43c-37ce-49bd-ae85-5891034fbd42")
-		)
-		(instances
-			(project "24V-36A-buck-converter"
-				(path "/ce8faf9b-a750-47d1-8425-288b950825c1"
-					(reference "R10")
 					(unit 1)
 				)
 			)
