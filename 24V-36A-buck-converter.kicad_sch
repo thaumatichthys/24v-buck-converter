@@ -2559,6 +2559,12 @@
 		(uuid "764323d5-7c40-4c75-aef2-6a503cbb956d")
 	)
 	(junction
+		(at 147.32 143.51)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7c7efdc9-2400-4866-af6c-5c9aec8c3431")
+	)
+	(junction
 		(at 187.96 134.62)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2593,6 +2599,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a31286d2-fb2d-428b-8b97-f039e32e1ef9")
+	)
+	(junction
+		(at 45.72 93.98)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "afb39318-b10a-4c7f-8efa-b741a5103f67")
 	)
 	(junction
 		(at 212.09 118.11)
@@ -2685,6 +2697,16 @@
 			(type default)
 		)
 		(uuid "0408dcf7-7996-47c8-b512-a42170c1cf2a")
+	)
+	(wire
+		(pts
+			(xy 187.96 143.51) (xy 147.32 143.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "04286d58-939c-4518-969a-ef032964a3e9")
 	)
 	(wire
 		(pts
@@ -2818,7 +2840,7 @@
 	)
 	(wire
 		(pts
-			(xy 160.02 102.87) (xy 172.72 102.87)
+			(xy 160.02 102.87) (xy 177.8 102.87)
 		)
 		(stroke
 			(width 0)
@@ -2888,7 +2910,7 @@
 	)
 	(wire
 		(pts
-			(xy 180.34 102.87) (xy 187.96 102.87)
+			(xy 185.42 102.87) (xy 187.96 102.87)
 		)
 		(stroke
 			(width 0)
@@ -3038,7 +3060,7 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 96.52) (xy 60.96 96.52)
+			(xy 31.75 96.52) (xy 60.96 96.52)
 		)
 		(stroke
 			(width 0)
@@ -3105,6 +3127,16 @@
 			(type default)
 		)
 		(uuid "720607ab-a3ea-4fbe-a43b-fce2f177c861")
+	)
+	(wire
+		(pts
+			(xy 187.96 142.24) (xy 187.96 143.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "746a6628-dc2c-4b4a-8341-0b93e995e993")
 	)
 	(wire
 		(pts
@@ -3388,6 +3420,16 @@
 	)
 	(wire
 		(pts
+			(xy 134.62 143.51) (xy 137.16 143.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b29161dd-f9bf-4806-9f80-81ee48e71add")
+	)
+	(wire
+		(pts
 			(xy 172.72 128.27) (xy 172.72 134.62)
 		)
 		(stroke
@@ -3468,7 +3510,7 @@
 	)
 	(wire
 		(pts
-			(xy 53.34 93.98) (xy 66.04 93.98)
+			(xy 39.37 93.98) (xy 45.72 93.98)
 		)
 		(stroke
 			(width 0)
@@ -3545,6 +3587,16 @@
 			(type default)
 		)
 		(uuid "c3c3a805-3b32-4e55-8da1-1baf45b32363")
+	)
+	(wire
+		(pts
+			(xy 144.78 143.51) (xy 147.32 143.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c485ba42-3a78-43b6-ab8f-05a128fe641d")
 	)
 	(wire
 		(pts
@@ -3628,6 +3680,16 @@
 	)
 	(wire
 		(pts
+			(xy 45.72 93.98) (xy 66.04 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d3d87705-662b-439b-a8c8-4f70f70bdc75")
+	)
+	(wire
+		(pts
 			(xy 203.2 90.17) (xy 214.63 90.17)
 		)
 		(stroke
@@ -3658,6 +3720,16 @@
 	)
 	(wire
 		(pts
+			(xy 147.32 120.65) (xy 147.32 143.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dc3e63d6-792a-4d72-8641-e43698b3c7b9")
+	)
+	(wire
+		(pts
 			(xy 64.77 123.19) (xy 64.77 125.73)
 		)
 		(stroke
@@ -3665,6 +3737,16 @@
 			(type default)
 		)
 		(uuid "dc989845-a77d-4214-aadc-26c99f0863e9")
+	)
+	(wire
+		(pts
+			(xy 45.72 93.98) (xy 45.72 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dccfe3b0-7de2-4f5c-823f-a48268389f22")
 	)
 	(wire
 		(pts
@@ -3816,8 +3898,18 @@
 		)
 		(uuid "fef2971b-83ad-437a-aa60-1b8a0cd18efc")
 	)
+	(label "SW_NODE"
+		(at 162.56 102.87 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "4ba46e84-229f-4ee5-a5f2-5165dd0517ec")
+	)
 	(label "EN"
-		(at 53.34 93.98 0)
+		(at 39.37 93.98 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3901,6 +3993,72 @@
 			(project "24V-36A-buck-converter"
 				(path "/ce8faf9b-a750-47d1-8425-288b950825c1"
 					(reference "C7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDPWR")
+		(at 146.05 60.96 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "00b63f84-2007-42c7-b02b-7ed43ab11400")
+		(property "Reference" "#PWR017"
+			(at 146.05 66.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GNDPWR"
+			(at 145.923 64.77 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 146.05 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 146.05 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDPWR\" , global ground"
+			(at 146.05 60.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "5b130f35-5272-4ead-91fd-657205c30656")
+		)
+		(instances
+			(project "24V-36A-buck-converter"
+				(path "/ce8faf9b-a750-47d1-8425-288b950825c1"
+					(reference "#PWR017")
 					(unit 1)
 				)
 			)
@@ -4109,17 +4267,16 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 146.05 60.96 0)
+		(lib_id "power:GNDPWR")
+		(at 49.53 125.73 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "06ce0c1e-1334-4c2b-a12d-4f62a8d2f65c")
-		(property "Reference" "#PWR017"
-			(at 146.05 67.31 0)
+		(uuid "0670aeff-fc3d-42dc-b1b7-2125432ea804")
+		(property "Reference" "#PWR04"
+			(at 49.53 130.81 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4127,8 +4284,8 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "GND"
-			(at 146.05 66.04 0)
+		(property "Value" "GNDPWR"
+			(at 49.53 130.81 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4136,7 +4293,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 146.05 60.96 0)
+			(at 49.53 127 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4145,7 +4302,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 146.05 60.96 0)
+			(at 49.53 127 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4153,8 +4310,8 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 146.05 60.96 0)
+		(property "Description" "Power symbol creates a global label with name \"GNDPWR\" , global ground"
+			(at 49.53 125.73 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4163,12 +4320,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "a07a8514-8175-4903-aa9f-3e2bc9bb08be")
+			(uuid "0e5c1e87-d64f-4d9b-ad6b-076eeb33d4cb")
 		)
 		(instances
 			(project "24V-36A-buck-converter"
 				(path "/ce8faf9b-a750-47d1-8425-288b950825c1"
-					(reference "#PWR017")
+					(reference "#PWR04")
 					(unit 1)
 				)
 			)
@@ -4595,72 +4752,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 45.72 104.14 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "19ab9a51-6ce9-4c59-b9b2-998f8d3b5189")
-		(property "Reference" "#PWR011"
-			(at 45.72 110.49 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 45.72 109.22 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 45.72 104.14 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 45.72 104.14 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 45.72 104.14 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "64fe71ca-34ff-474e-8680-c2da679e7428")
-		)
-		(instances
-			(project "24V-36A-buck-converter"
-				(path "/ce8faf9b-a750-47d1-8425-288b950825c1"
-					(reference "#PWR011")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:LED")
 		(at 146.05 46.99 90)
 		(unit 1)
@@ -5042,7 +5133,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_SO:Texas_HTSSOP-14-1EP_4.4x5mm_P0.65mm_EP3.4x5mm_Mask3.155x3.255mm_ThermalVias"
+		(property "Footprint" "Package_SO:Texas_HTSSOP-14-1EP_4.4x5mm_P0.65mm_EP3.4x5mm_Mask3.155x3.255mm"
 			(at 83.82 118.11 0)
 			(effects
 				(font
@@ -5125,6 +5216,71 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GNDPWR")
+		(at 31.75 104.14 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "248e2e7c-cc99-4416-9ec6-fcd799b4789d")
+		(property "Reference" "#PWR07"
+			(at 31.75 109.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GNDPWR"
+			(at 31.75 109.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 31.75 105.41 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 31.75 105.41 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDPWR\" , global ground"
+			(at 31.75 104.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "2f65fa78-dd64-46ef-9aff-dfff93094cce")
+		)
+		(instances
+			(project "24V-36A-buck-converter"
+				(path "/ce8faf9b-a750-47d1-8425-288b950825c1"
+					(reference "#PWR07")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Connector_Generic:Conn_01x02")
 		(at 54.61 48.26 180)
 		(unit 1)
@@ -5187,6 +5343,72 @@
 			(project ""
 				(path "/ce8faf9b-a750-47d1-8425-288b950825c1"
 					(reference "J5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDPWR")
+		(at 158.75 60.96 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "29c5d109-4ce5-44b4-9254-416bdafb1668")
+		(property "Reference" "#PWR018"
+			(at 158.75 66.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GNDPWR"
+			(at 158.623 64.77 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 158.75 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 158.75 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDPWR\" , global ground"
+			(at 158.75 60.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "79585b04-86f8-45e0-a3d5-8f88f7807289")
+		)
+		(instances
+			(project "24V-36A-buck-converter"
+				(path "/ce8faf9b-a750-47d1-8425-288b950825c1"
+					(reference "#PWR018")
 					(unit 1)
 				)
 			)
@@ -5681,73 +5903,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector_Generic:Conn_01x01")
-		(at 107.95 45.72 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "45cc4fe0-3f1b-43c4-bc2f-d70c95c76dea")
-		(property "Reference" "J1"
-			(at 110.49 44.4499 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "Conn_01x01"
-			(at 110.49 46.9899 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 107.95 45.72 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 107.95 45.72 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 107.95 45.72 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "aa642d54-f95b-439d-8de9-10a9ab42587d")
-		)
-		(instances
-			(project ""
-				(path "/ce8faf9b-a750-47d1-8425-288b950825c1"
-					(reference "J1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R")
 		(at 60.96 100.33 180)
 		(unit 1)
@@ -5819,7 +5974,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 45.72 100.33 0)
+		(at 31.75 100.33 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -5828,7 +5983,7 @@
 		(fields_autoplaced yes)
 		(uuid "4b314c7c-dc98-4f7d-9074-d33e8824cf87")
 		(property "Reference" "C1"
-			(at 49.53 99.0599 0)
+			(at 35.56 99.0599 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5837,7 +5992,7 @@
 			)
 		)
 		(property "Value" "220n"
-			(at 49.53 101.5999 0)
+			(at 35.56 101.5999 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5846,7 +6001,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 46.6852 104.14 0)
+			(at 32.7152 104.14 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5855,7 +6010,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 45.72 100.33 0)
+			(at 31.75 100.33 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5864,7 +6019,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 45.72 100.33 0)
+			(at 31.75 100.33 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5962,7 +6117,7 @@
 	)
 	(symbol
 		(lib_id "power:GNDPWR")
-		(at 147.32 120.65 0)
+		(at 147.32 143.51 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -5971,7 +6126,7 @@
 		(fields_autoplaced yes)
 		(uuid "4ed7af85-bad1-4550-91b8-f336d51413b2")
 		(property "Reference" "#PWR03"
-			(at 147.32 125.73 0)
+			(at 147.32 148.59 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5980,7 +6135,7 @@
 			)
 		)
 		(property "Value" "GNDPWR"
-			(at 147.193 124.46 0)
+			(at 147.193 147.32 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5988,7 +6143,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 147.32 121.92 0)
+			(at 147.32 144.78 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5997,7 +6152,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 147.32 121.92 0)
+			(at 147.32 144.78 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6006,7 +6161,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GNDPWR\" , global ground"
-			(at 147.32 120.65 0)
+			(at 147.32 143.51 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6173,7 +6328,7 @@
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "670bcb6b-1fe7-484e-a5e8-a45a9ec56971")
+		(uuid "6225ab1c-994b-4007-b035-50f32d45a987")
 		(property "Reference" "J2"
 			(at 110.49 57.1499 0)
 			(effects
@@ -6183,7 +6338,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Conn_01x01"
+		(property "Value" "8196"
 			(at 110.49 59.6899 0)
 			(effects
 				(font
@@ -6192,7 +6347,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "8196:KEYSTONE_8196"
 			(at 107.95 58.42 0)
 			(effects
 				(font
@@ -6220,12 +6375,82 @@
 			)
 		)
 		(pin "1"
-			(uuid "489b3c8f-05df-49fe-9eb4-1ea9812007ef")
+			(uuid "8e082c8e-7e7e-4f7e-bb1d-b7d5e6456c8a")
 		)
 		(instances
 			(project "24V-36A-buck-converter"
 				(path "/ce8faf9b-a750-47d1-8425-288b950825c1"
 					(reference "J2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 45.72 102.87 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6ea4368f-4f08-49d3-91cb-1cf04e233e84")
+		(property "Reference" "C16"
+			(at 49.53 101.5999 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "220n"
+			(at 49.53 104.1399 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 46.6852 106.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 45.72 102.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 45.72 102.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "bceb88b6-ebfb-4af4-a36a-a91f0484f581")
+		)
+		(pin "2"
+			(uuid "5b8f1415-f3cd-4fd1-a4e4-6e485c6f7676")
+		)
+		(instances
+			(project "24V-36A-buck-converter"
+				(path "/ce8faf9b-a750-47d1-8425-288b950825c1"
+					(reference "C16")
 					(unit 1)
 				)
 			)
@@ -6370,7 +6595,7 @@
 	)
 	(symbol
 		(lib_id "Device:L")
-		(at 176.53 102.87 90)
+		(at 181.61 102.87 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -6379,7 +6604,7 @@
 		(fields_autoplaced yes)
 		(uuid "802c02dd-615d-4683-8abc-1a3452fb6114")
 		(property "Reference" "L1"
-			(at 176.53 97.79 90)
+			(at 181.61 97.79 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6387,15 +6612,15 @@
 			)
 		)
 		(property "Value" "B82559A5682A033"
-			(at 176.53 100.33 90)
+			(at 181.61 100.33 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Footprint" ""
-			(at 176.53 102.87 0)
+		(property "Footprint" "0thaumati-footprintslib:B82559A5682A033"
+			(at 181.61 102.87 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6404,7 +6629,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.tdk-electronics.tdk.com/inf/30/db/ind_2008/b82559_a033.pdf"
-			(at 176.53 102.87 0)
+			(at 181.61 102.87 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6413,7 +6638,7 @@
 			)
 		)
 		(property "Description" "Inductor"
-			(at 176.53 102.87 0)
+			(at 181.61 102.87 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6497,6 +6722,71 @@
 			(project "24V-36A-buck-converter"
 				(path "/ce8faf9b-a750-47d1-8425-288b950825c1"
 					(reference "#PWR08")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x01")
+		(at 80.01 58.42 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "88457e5f-2f9e-4a66-9e19-216d3160e883")
+		(property "Reference" "J4"
+			(at 80.01 52.07 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "8196"
+			(at 80.01 54.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "8196:KEYSTONE_8196"
+			(at 80.01 58.42 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 80.01 58.42 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 80.01 58.42 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "2f18c962-0da6-4c0f-a201-a8b80f01a88d")
+		)
+		(instances
+			(project "24V-36A-buck-converter"
+				(path "/ce8faf9b-a750-47d1-8425-288b950825c1"
+					(reference "J4")
 					(unit 1)
 				)
 			)
@@ -6593,7 +6883,7 @@
 				)
 			)
 		)
-		(property "Value" "Conn_01x01"
+		(property "Value" "8196"
 			(at 80.01 41.91 0)
 			(effects
 				(font
@@ -6601,7 +6891,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "8196:KEYSTONE_8196"
 			(at 80.01 45.72 0)
 			(effects
 				(font
@@ -6668,7 +6958,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Potentiometer_THT:Potentiometer_Bourns_3296W_Vertical"
 			(at 187.96 123.19 0)
 			(effects
 				(font
@@ -6780,17 +7070,35 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 158.75 60.96 0)
+		(lib_id "Connector_Generic:Conn_01x01")
+		(at 107.95 45.72 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "998b05fa-3664-412b-831d-7eca916b33e5")
-		(property "Reference" "#PWR018"
-			(at 158.75 67.31 0)
+		(uuid "9d10778c-92cf-4417-a37c-fcd9da218947")
+		(property "Reference" "J1"
+			(at 110.49 44.4499 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "8196"
+			(at 110.49 46.9899 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "8196:KEYSTONE_8196"
+			(at 107.95 45.72 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6798,16 +7106,8 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "GND"
-			(at 158.75 66.04 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 158.75 60.96 0)
+		(property "Datasheet" "~"
+			(at 107.95 45.72 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6815,17 +7115,8 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" ""
-			(at 158.75 60.96 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 158.75 60.96 0)
+		(property "Description" "Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 107.95 45.72 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6834,12 +7125,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "9270417a-ce16-44e0-8f0a-6d96c38f4b34")
+			(uuid "1909b6ec-639a-4688-8ccc-c87610e4fa1f")
 		)
 		(instances
 			(project "24V-36A-buck-converter"
 				(path "/ce8faf9b-a750-47d1-8425-288b950825c1"
-					(reference "#PWR018")
+					(reference "J1")
 					(unit 1)
 				)
 			)
@@ -6987,7 +7278,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 180.34 52.07 0)
+		(at 134.62 143.51 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -6995,7 +7286,7 @@
 		(dnp no)
 		(uuid "af2c38b9-4ac5-4aa3-8309-8db86fe3236d")
 		(property "Reference" "#PWR021"
-			(at 180.34 58.42 0)
+			(at 134.62 149.86 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7004,7 +7295,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 180.34 55.88 0)
+			(at 134.62 147.32 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7012,7 +7303,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 180.34 52.07 0)
+			(at 134.62 143.51 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7021,7 +7312,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 180.34 52.07 0)
+			(at 134.62 143.51 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7030,7 +7321,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 180.34 52.07 0)
+			(at 134.62 143.51 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7111,72 +7402,6 @@
 			(project "24V-36A-buck-converter"
 				(path "/ce8faf9b-a750-47d1-8425-288b950825c1"
 					(reference "#PWR010")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 49.53 125.73 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "b56140d3-7ee3-4b93-84bf-6e18e7436b47")
-		(property "Reference" "#PWR04"
-			(at 49.53 132.08 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 49.53 130.81 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 49.53 125.73 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 49.53 125.73 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 49.53 125.73 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "1eb7555e-1a1a-4281-a896-d9a2697eb784")
-		)
-		(instances
-			(project "24V-36A-buck-converter"
-				(path "/ce8faf9b-a750-47d1-8425-288b950825c1"
-					(reference "#PWR04")
 					(unit 1)
 				)
 			)
@@ -7383,6 +7608,72 @@
 			(project "24V-36A-buck-converter"
 				(path "/ce8faf9b-a750-47d1-8425-288b950825c1"
 					(reference "#PWR019")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 45.72 106.68 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "bd1a883e-e78c-40c1-bf51-6bd00e03ee97")
+		(property "Reference" "#PWR011"
+			(at 45.72 113.03 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 45.72 111.76 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 45.72 106.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 45.72 106.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 45.72 106.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "36358e73-6c20-492a-8b8c-d07ff471bd8c")
+		)
+		(instances
+			(project "24V-36A-buck-converter"
+				(path "/ce8faf9b-a750-47d1-8425-288b950825c1"
+					(reference "#PWR011")
 					(unit 1)
 				)
 			)
@@ -7664,7 +7955,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 184.15 52.07 90)
+		(at 140.97 143.51 90)
 		(mirror x)
 		(unit 1)
 		(exclude_from_sim no)
@@ -7673,7 +7964,7 @@
 		(dnp no)
 		(uuid "ce38ec45-f7b6-402b-9e77-5f751fbb97c5")
 		(property "Reference" "R10"
-			(at 184.15 46.99 90)
+			(at 140.97 138.43 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7681,7 +7972,7 @@
 			)
 		)
 		(property "Value" "0"
-			(at 184.15 49.53 90)
+			(at 140.97 140.97 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7689,7 +7980,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
-			(at 184.15 50.292 90)
+			(at 140.97 141.732 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7698,7 +7989,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 184.15 52.07 0)
+			(at 140.97 143.51 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7707,7 +7998,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 184.15 52.07 0)
+			(at 140.97 143.51 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7725,71 +8016,6 @@
 			(project "24V-36A-buck-converter"
 				(path "/ce8faf9b-a750-47d1-8425-288b950825c1"
 					(reference "R10")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GNDPWR")
-		(at 187.96 52.07 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "d2bb35eb-a72d-4aa0-85d7-5e63fef6625f")
-		(property "Reference" "#PWR022"
-			(at 187.96 57.15 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GNDPWR"
-			(at 187.96 55.88 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 187.96 53.34 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 187.96 53.34 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GNDPWR\" , global ground"
-			(at 187.96 52.07 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "7a513825-3746-40b1-a131-a4dea4aba829")
-		)
-		(instances
-			(project "24V-36A-buck-converter"
-				(path "/ce8faf9b-a750-47d1-8425-288b950825c1"
-					(reference "#PWR022")
 					(unit 1)
 				)
 			)
@@ -7933,72 +8159,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 187.96 142.24 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "df35d8e4-f3d3-43c5-b83d-f693cb9f63bc")
-		(property "Reference" "#PWR07"
-			(at 187.96 148.59 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 187.96 147.32 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 187.96 142.24 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 187.96 142.24 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 187.96 142.24 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "eda85990-5de5-46e8-a80e-0f8140061fdc")
-		)
-		(instances
-			(project "24V-36A-buck-converter"
-				(path "/ce8faf9b-a750-47d1-8425-288b950825c1"
-					(reference "#PWR07")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R")
 		(at 119.38 114.3 270)
 		(mirror x)
@@ -8092,7 +8252,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 97.79 97.4852 0)
 			(effects
 				(font
@@ -8202,71 +8362,6 @@
 			(project "24V-36A-buck-converter"
 				(path "/ce8faf9b-a750-47d1-8425-288b950825c1"
 					(reference "Q5")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector_Generic:Conn_01x01")
-		(at 80.01 58.42 180)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "fb458007-1bdf-4ad6-92e6-7cd0b8156d9d")
-		(property "Reference" "J4"
-			(at 80.01 52.07 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "Conn_01x01"
-			(at 80.01 54.61 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 80.01 58.42 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 80.01 58.42 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 80.01 58.42 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "e2b4fb1c-6a20-41af-88d2-8570f3bb7ccc")
-		)
-		(instances
-			(project "24V-36A-buck-converter"
-				(path "/ce8faf9b-a750-47d1-8425-288b950825c1"
-					(reference "J4")
 					(unit 1)
 				)
 			)
